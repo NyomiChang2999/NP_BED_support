@@ -1,0 +1,7 @@
+info:
+  name: Checkpoint 0 (14 requests, in order)
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

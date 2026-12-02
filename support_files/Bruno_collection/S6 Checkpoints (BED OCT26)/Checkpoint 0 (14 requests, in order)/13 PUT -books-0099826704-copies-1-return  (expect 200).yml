@@ -1,0 +1,18 @@
+info:
+  name: 13 PUT /books/0099826704/copies/1/return  (expect 200)
+  type: http
+  seq: 13
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/books/0099826704/copies/1/return"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 200 (returned)"

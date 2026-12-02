@@ -1,0 +1,18 @@
+info:
+  name: 10 PUT /books/0099826704/copies/1/rent  (expect 200)
+  type: http
+  seq: 10
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/books/0099826704/copies/1/rent"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 200 (rented)"

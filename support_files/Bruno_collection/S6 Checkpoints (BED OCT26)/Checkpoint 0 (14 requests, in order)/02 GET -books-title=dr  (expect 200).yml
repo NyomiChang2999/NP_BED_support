@@ -1,0 +1,22 @@
+info:
+  name: 02 GET /books?title=dr  (expect 200)
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/books?title=dr"
+  params:
+    - name: title
+      value: dr
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 200 (only matching titles)"

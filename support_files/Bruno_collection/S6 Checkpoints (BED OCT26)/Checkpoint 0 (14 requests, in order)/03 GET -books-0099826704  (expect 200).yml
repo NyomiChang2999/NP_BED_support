@@ -1,0 +1,18 @@
+info:
+  name: 03 GET /books/0099826704  (expect 200)
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{baseUrl}}/books/0099826704"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 200 (The Firm)"

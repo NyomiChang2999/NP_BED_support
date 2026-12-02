@@ -1,0 +1,18 @@
+info:
+  name: 09 DELETE /books/0000000003/copies/2  (expect 404)
+  type: http
+  seq: 9
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/books/0000000003/copies/2"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 404 (same delete again)"

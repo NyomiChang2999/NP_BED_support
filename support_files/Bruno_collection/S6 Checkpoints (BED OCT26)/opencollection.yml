@@ -1,0 +1,20 @@
+opencollection: 1.0.0
+
+info:
+  name: S6 Checkpoints (BED OCT26)
+  version: "1"
+
+request:
+  variables:
+    - name: baseUrl
+      value: http://localhost:3000
+
+docs:
+  content: "Session 6. Run s6-reset.sql first. Send the requests ONE AT A TIME, IN ORDER, and type each status code into s6-results.xlsx. Order matters: 08 before 09, 10 before 11 before 13."
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

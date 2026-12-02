@@ -1,0 +1,18 @@
+info:
+  name: 06 GET /books/0000000003/copies/1  (expect 200)
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}/books/0000000003/copies/1"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 200 (copy 1)"

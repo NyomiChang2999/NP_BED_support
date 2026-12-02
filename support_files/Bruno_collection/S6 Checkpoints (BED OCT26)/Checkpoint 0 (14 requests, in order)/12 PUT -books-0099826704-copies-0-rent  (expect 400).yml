@@ -1,0 +1,18 @@
+info:
+  name: 12 PUT /books/0099826704/copies/0/rent  (expect 400)
+  type: http
+  seq: 12
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/books/0099826704/copies/0/rent"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 400 (bad copy number)"

@@ -1,0 +1,18 @@
+info:
+  name: 11 PUT /books/0099826704/copies/1/rent  (expect 409)
+  type: http
+  seq: 11
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/books/0099826704/copies/1/rent"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
+
+docs: "Expected: 409 (same rent again)"

@@ -1,0 +1,7 @@
+info:
+  name: Add a Copy (4 requests, in order)
+  type: folder
+  seq: 2
+
+request:
+  auth: inherit
