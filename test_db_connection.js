@@ -1,16 +1,5 @@
 const sql = require('mssql');
-
-const dbConfig = {
-  server: 'db',
-  port: 1433,
-
-  user: 'sa',
-  password: process.env.MSSQL_SA_PASSWORD,
-
-  options: {
-    trustServerCertificate: true,
-  },
-};
+const dbConfig = require('./dbConfig');
 
 async function testConnection() {
   let connection;
