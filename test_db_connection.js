@@ -5,7 +5,7 @@ const dbConfig = {
   port: 1433,
 
   user: 'sa',
-  password: process.env.MSSQL_SA_PASSWORD || 'MSDB4msce',
+  password: process.env.MSSQL_SA_PASSWORD,
 
   options: {
     trustServerCertificate: true,

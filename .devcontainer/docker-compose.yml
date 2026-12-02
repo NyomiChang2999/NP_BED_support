@@ -4,6 +4,7 @@ services:
       context: .
       dockerfile: Dockerfile
     environment:
+      WORKSPACE_FOLDER: /NP_BED_Starter
       MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:-MSDB4msce}
     volumes:
       - ..:/NP_BED_Starter
