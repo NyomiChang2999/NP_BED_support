@@ -6,7 +6,7 @@ services:
     environment:
       MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:-MSDB4msce}
     volumes:
-      - ..:/NP_BED_starter
+      - ..:/NP_BED_Starter
     command: sleep infinity
     depends_on:
       - db
